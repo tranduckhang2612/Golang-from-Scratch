@@ -8,4 +8,6 @@
 - fix size array
 - dynamic array (slice)
 - map
-- struct 
+- struct - memory alignment padding 
+
+Issues related to .... in golang :)))

@@ -1,24 +1,26 @@
 package main
-import ("fmt"; 
-	"golang-from-scratch/GoBasic")
 
-func main()  {
-	fmt.Println("Hello")
-	// gobasic.BasicArray(
-	// )
-	gobasic.BasicSlices()
+import (
+	"fmt" 
+	"golang-from-scratch/GoBasic"
+)
 
+func main(){
+	// dynamicArray.go
+	capacity := 3
+	arr := make([]int, capacity)
+	arr[0] = 11
+	arr[1] = 22
+	arr[2] = 33
 
-	// Anonymous Function
-	func ()  {
-		fmt.Println("Hello Anonymous Function")
-	} ()
+	fmt.Println(arr)
+	// How to add 44 into arr with cap =3
+	capacity++
+	tmp := gobasic.ReallocInt(arr, capacity)
+	arr = tmp
+	arr[3] = 44
+	
+	fmt.Println(arr)
 
-	// functions.go
-	result:= gobasic.ApplyOperation(5, 3, gobasic.Add)
-	fmt.Println("5 + 3 = ", result)
-
-	multiplyBy2 := gobasic.CreateMultiplier(2)
-	fmt.Println("6 * 2 = ", multiplyBy2(6))
 }
 

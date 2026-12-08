@@ -32,3 +32,4 @@ func AppendSlice (sl *Slice, newVal int){
 	// 	gobasic.AppendSlice(sl1, val)
 	// 	fmt.Printf("%v len=%d cap=%d\n", sl1.Data[:sl1.Len], sl1.Len, sl1.Cap)
 	// }
+

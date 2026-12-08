@@ -6,7 +6,7 @@ func ReallocInt(OldArray []int, newCap int) []int {
 	return resize
 }
 
-// // dynamicArray.go fun main()
+// // dynamicArray.go fun main()``
 // 	capacity := 3
 // 	arr := make([]int, capacity)
 // 	arr[0] = 11

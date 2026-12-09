@@ -1,28 +1,29 @@
 package main
 
 import (
+	// "fmt"
 	"fmt"
 	"golang-from-scratch/GoBasic"
 )
 
 func main(){
-	var buckets [gobasic.Size]gobasic.Node
+	var head *gobasic.LinkedList = gobasic.CreateList(10)
 
-	buckets[gobasic.Hash("abc")] =gobasic.Node{
-		Key: "abc", 
-		Value: 22, 
-		Next: nil, 
-	}
+	gobasic.AppendList(head, 20)
+	gobasic.AppendList(head, 30)
+	gobasic.AppendList(head, 40)
+	gobasic.AppendList(head, 50)
 
-	buckets[gobasic.Hash("bca")].Next = &gobasic.Node{
-		Key: "bca",
-		Value: 77,
-		Next: nil,
-	}
-	
-	fmt.Println(gobasic.Get(&buckets, "abc"))
-	fmt.Println(gobasic.Get(&buckets, "bca"))
-	fmt.Println(gobasic.Get(&buckets, "kk"))
+	gobasic.PrintList(head)
+
+	gobasic.MapList(head, gobasic.X2)
+	gobasic.PrintList(head)
+
+	gobasic.MapList(head, gobasic.X10)
+	gobasic.PrintList(head)
+
+	applyList := gobasic.Apply(head, gobasic.Add)
+	fmt.Println(applyList)
 
 }
 
